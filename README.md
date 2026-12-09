@@ -2,6 +2,7 @@
 
 # CurvesTestTask
 
+[![CI](https://github.com/Shikaree68/CurvesTestTask/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/CurvesTestTask/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 
 Тестовое задание: иерархия кривых в динамической библиотеке, случайная
