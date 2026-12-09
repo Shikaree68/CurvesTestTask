@@ -69,7 +69,7 @@ void FillCirclesContainer(std::vector<std::shared_ptr<curve::Curve>>& curves,
 						  std::vector<std::shared_ptr<curve::Circle>>& circles) {
 	for(const auto& curve : curves) {
 		if(curve != nullptr && curve->GetType() == curve::Type::Circle) {
-			circles.emplace_back(dynamic_cast<curve::Circle*>(curve.get()));
+			circles.emplace_back(std::dynamic_pointer_cast<curve::Circle>(curve));
 		}
 	}
 }
